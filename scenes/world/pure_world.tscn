@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dwgr1jlwgdlfk"]
 
 [ext_resource type="Script" uid="uid://4ijjnujs6utg" path="res://scripts/world/ground_renderer.gd" id="1_csu5o"]
+[ext_resource type="Script" uid="uid://kqpxk0fhqnk0" path="res://scripts/player/player.gd" id="2_mkg57"]
 
 [node name="PureWorld" type="Node2D" unique_id=1476952396]
 
@@ -11,6 +12,10 @@ offset = Vector2(0, 80)
 script = ExtResource("1_csu5o")
 
 [node name="Sortables" type="Node2D" parent="." unique_id=803591423]
+
+[node name="Player" type="Node2D" parent="Sortables" unique_id=2009064902]
+script = ExtResource("2_mkg57")
+world_position = Vector3(4, 4, 0)
 
 [node name="Effects" type="Node2D" parent="." unique_id=1857535402]
 
