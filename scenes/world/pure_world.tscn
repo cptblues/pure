@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dwgr1jlwgdlfk"]
+
+[ext_resource type="Script" uid="uid://4ijjnujs6utg" path="res://scripts/world/ground_renderer.gd" id="1_csu5o"]
+
+[node name="PureWorld" type="Node2D" unique_id=1476952396]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1802929100]
+offset = Vector2(0, 80)
+
+[node name="GroundRenderer" type="Node2D" parent="." unique_id=1643388394]
+script = ExtResource("1_csu5o")
+
+[node name="Sortables" type="Node2D" parent="." unique_id=803591423]
+
+[node name="Effects" type="Node2D" parent="." unique_id=1857535402]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=897014572]
