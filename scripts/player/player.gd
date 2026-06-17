@@ -40,5 +40,5 @@ func screen_direction_to_world_direction(input_direction: Vector2) -> Vector2:
 
 
 func _draw() -> void:
-	draw_circle(Vector2(0, -10), 6.0, BODY_COLOR)
-	draw_circle(Vector2(0, 0), 2.0, FEET_COLOR)
+	draw_rect(Rect2(Vector2(-32, -80), Vector2(64, 80)), BODY_COLOR)
+	draw_circle(Vector2.ZERO, 3.0, FEET_COLOR)

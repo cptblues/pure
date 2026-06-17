@@ -1,8 +1,8 @@
 class_name IsoMath
 
-const TILE_WIDTH := 32.0
-const TILE_HEIGHT := 16.0
-const HEIGHT_STEP := 12.0
+const TILE_WIDTH := 64.0
+const TILE_HEIGHT := 32.0
+const HEIGHT_STEP := 24.0
 
 
 static func world_to_screen(world_position: Vector3) -> Vector2:

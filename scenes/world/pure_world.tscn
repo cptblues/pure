@@ -1,12 +1,15 @@
 [gd_scene format=3 uid="uid://dwgr1jlwgdlfk"]
 
 [ext_resource type="Script" uid="uid://4ijjnujs6utg" path="res://scripts/world/ground_renderer.gd" id="1_csu5o"]
+[ext_resource type="Script" uid="uid://cgybojsjyw8p" path="res://scripts/player/camera_follow.gd" id="1_frpjq"]
 [ext_resource type="Script" uid="uid://kqpxk0fhqnk0" path="res://scripts/player/player.gd" id="2_mkg57"]
 
 [node name="PureWorld" type="Node2D" unique_id=1476952396]
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1802929100]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1802929100 node_paths=PackedStringArray("target")]
 offset = Vector2(0, 80)
+script = ExtResource("1_frpjq")
+target = NodePath("../Sortables/Player")
 
 [node name="GroundRenderer" type="Node2D" parent="." unique_id=1643388394]
 script = ExtResource("1_csu5o")
@@ -15,7 +18,7 @@ script = ExtResource("1_csu5o")
 
 [node name="Player" type="Node2D" parent="Sortables" unique_id=2009064902]
 script = ExtResource("2_mkg57")
-world_position = Vector3(4, 4, 0)
+world_position = Vector3(4.5, 4.5, 0)
 
 [node name="Effects" type="Node2D" parent="." unique_id=1857535402]
 
